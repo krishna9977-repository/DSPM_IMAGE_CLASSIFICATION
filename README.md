@@ -51,7 +51,7 @@ ISIC dermoscopic image dataset with 8 diagnostic classes: <!-- Add the dataset s
 
 **EfficientNetV2-S** was selected as the best model because it had the highest macro F1. EfficientNet-B3 had slightly higher accuracy but performed worse on the rare classes.
 
-![Macro F1 comparison](images/macro_f1_comparison.png)
+![Macro F1 comparison](images/macro_f1_comparison.webp)
 
 ### Per-class performance (EfficientNetV2-S)
 
@@ -66,7 +66,7 @@ ISIC dermoscopic image dataset with 8 diagnostic classes: <!-- Add the dataset s
 | MEL | 0.67 | 0.67 | 0.67 |
 | AK | 0.68 | 0.62 | 0.65 |
 
-![Confusion matrix](images/confusion_matrix_efficientnet_v2_s.png)
+![Confusion matrix](images/confusion_matrix_efficientnet_v2_s.webp)
 
 ### Key findings
 
@@ -74,7 +74,7 @@ ISIC dermoscopic image dataset with 8 diagnostic classes: <!-- Add the dataset s
 - **Weighted sampling helped the rare classes.** VASC and DF, with only about 200 training images each, still reached F1 scores of 0.85 and 0.72.
 - **Melanoma vs. mole is the hardest distinction.** 82 melanomas were predicted as moles (NV), and 118 moles were predicted as melanoma. These two classes look visually similar, and this is the most important error to reduce in a real screening setting.
 
-![Validation F1 by epoch](images/validation_f1_curves.png)
+![Validation F1 by epoch](images/validation_f1_curves.webp)
 
 ## Repository structure
 
