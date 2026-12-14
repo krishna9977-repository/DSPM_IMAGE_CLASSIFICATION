@@ -96,7 +96,7 @@ ISIC dermoscopic image dataset with 8 diagnostic classes: <!-- Add the dataset s
 ISIC dermoscopic image dataset with 25,300+ images across 8 diagnostic
 classes. The images are not included in this repository due to their size.
 
-- **Original source:** [(https://www.kaggle.com/datasets/ahmedxc4/skin-ds)]
+- **Original source:** [(https://www.kaggle.com/datasets/salviohexia/isic-2019-skin-lesion-images-for-classification)]
 - **Available on request:** if you'd like the exact folder setup used in
   this project, contact me at krishna.g.shete@gmail.com or via
   [LinkedIn](https://www.linkedin.com/in/krishnashete).
