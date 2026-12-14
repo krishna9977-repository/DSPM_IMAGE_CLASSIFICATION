@@ -91,6 +91,18 @@ ISIC dermoscopic image dataset with 8 diagnostic classes: <!-- Add the dataset s
 3. Run all cells. The notebook installs `timm` automatically. Model weights, classification reports and confusion matrices are saved to `save_dir`.
 
 **Libraries:** PyTorch, torchvision, timm, scikit-learn, pandas, NumPy, Matplotlib, seaborn
+## Dataset
+
+ISIC dermoscopic image dataset with 25,300+ images across 8 diagnostic
+classes. The images are not included in this repository due to their size.
+
+- **Original source:** [(https://www.kaggle.com/datasets/ahmedxc4/skin-ds)]
+- **Available on request:** if you'd like the exact folder setup used in
+  this project, contact me at krishna.g.shete@gmail.com or via
+  [LinkedIn](https://www.linkedin.com/in/krishnashete).
+
+Expected folder structure: one folder per class
+(AK/, BCC/, BKL/, DF/, MEL/, NV/, SCC/, VASC/).
 
 ## Limitations and next steps
 
