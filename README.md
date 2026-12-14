@@ -51,7 +51,7 @@ ISIC dermoscopic image dataset with 8 diagnostic classes: <!-- Add the dataset s
 
 **EfficientNetV2-S** was selected as the best model because it had the highest macro F1. EfficientNet-B3 had slightly higher accuracy but performed worse on the rare classes.
 
-![Macro F1 comparison](images/macro_f1_comparison.webp)
+![Macro F1 comparison](images/comparision.webp)
 
 ### Per-class performance (EfficientNetV2-S)
 
